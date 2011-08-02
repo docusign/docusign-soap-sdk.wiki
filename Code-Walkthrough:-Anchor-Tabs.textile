@@ -1,4 +1,3 @@
-
 h3. Anchor Tabs
 
 (for a general overview of Tabs go "here":concepts-tabs)
