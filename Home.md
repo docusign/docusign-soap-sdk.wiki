@@ -3,7 +3,7 @@ Welcome to the DocuSign-eSignature-SDK wiki!
 This is intended to be a supplement to the documentation you can get from <a href="http://www.docusign.com/devcenter">DocuSign eSignature Developer Center</a>
 
 We have put together some walkthroughs that will get you going with eSignature development.  You probably want to start with the basics like sending your first electronic signature envelope:
-[[Code Walkthrough: Create And Send Envelope]]
+[[Code Walkthrough _ Create And Send Envelope]]
 
 Next we'd advise you to read the articles on requesting the status of the document:
 [[Code Walkthrough: The RequestStatus methods]]
