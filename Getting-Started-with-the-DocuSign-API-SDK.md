@@ -6,6 +6,8 @@ This page is designed to get you up and running with the DocuSign API SDK. In 5 
 - Send a sample document  
 
 
+## 0) Visit the following URL  
+http://docusign.com/developer-center
 
 ## 1) Click "Get a FREE Dev Account"  
 ![1](https://s3.amazonaws.com/wiki_getting_started/devcenter.png)  
