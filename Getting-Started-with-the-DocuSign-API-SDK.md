@@ -19,14 +19,14 @@ This page is designed to get you up and running with the DocuSign API SDK. In 5 
 ![3](https://s3.amazonaws.com/wiki_getting_started/devcenter_email.png)  
 
 
-## Go through the Setup process (choose a password and security question)  
+## Choose a password and security question 
 ![4](https://s3.amazonaws.com/wiki_getting_started/devcenter_form.png)  
 
 
 ***
 
 ## You are now logged into the Demo Console  
-When logging into your demo account, make sure you visit https://DEMO.docusign.net and not https://WWW.docusign.net  
+When logging into your Demo account, make sure you visit https://DEMO.docusign.net and not https://WWW.docusign.net  
 
 
 ## Click on your name in the top-right, then click "Preferences" in the drop-down  
