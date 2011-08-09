@@ -12,7 +12,6 @@ This page is designed to get you up and running with the DocuSign API SDK. In 5 
 ![1](https://s3.amazonaws.com/wiki_getting_started/devcenter.png)  
 
 ***
-
 ## Fill out the form that pops up  
 ![2](https://s3.amazonaws.com/wiki_getting_started/devcenter_signupform.png)  
 
