@@ -44,4 +44,4 @@ Click "Request Key" to get an Integrator's Key
 ***
 
 Copy down your Active Integrator Key, you will use this in a moment.   
-> You now are registered with DocuSign as a Dev Account and are ready to build the SDK sample. If you want to test your credentials before building the sample, you can visit http://aws2.docusign.com/DocuSignSample and input your username/password/key.   
+    You now are registered with DocuSign as a Dev Account and are ready to build the SDK sample. If you want to test your credentials before building the sample, you can visit http://aws2.docusign.com/DocuSignSample and input your username/password/key.   
