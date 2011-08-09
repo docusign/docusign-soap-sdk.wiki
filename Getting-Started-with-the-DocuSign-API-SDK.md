@@ -23,8 +23,6 @@ This page is designed to get you up and running with the DocuSign API SDK. In 5 
 ![4](https://s3.amazonaws.com/wiki_getting_started/devcenter_form.png)  
 
 
-***
-
 ## You are now logged into the Demo Console  
 When logging into your Demo account, make sure you visit https://DEMO.docusign.net and not https://WWW.docusign.net  
 
