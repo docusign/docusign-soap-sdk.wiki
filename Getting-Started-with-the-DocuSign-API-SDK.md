@@ -13,37 +13,41 @@ This page is designed to get you up and running with the DocuSign API SDK. In 5 
 
 ***
 
-Fill out the form that pops up  
+## Fill out the form that pops up  
 ![2](https://s3.amazonaws.com/wiki_getting_started/devcenter_signupform.png)  
 
 ***
 
-You will receive an email in a few minutes, open the email and click the "Setup" link.  
+## You will receive an email in a few minutes, open the email and click the "Setup" link.  
 ![3](https://s3.amazonaws.com/wiki_getting_started/devcenter_email.png)  
 
 ***
 
-Go through the Setup process (choose a password and security question)  
+## Go through the Setup process (choose a password and security question)  
 ![4](https://s3.amazonaws.com/wiki_getting_started/devcenter_form.png)  
 
 ***
 
 (You are now logged into the Demo Console)  
      When logging into your demo account, make sure you visit https://DEMO.docusign.net and not https://WWW.docusign.net  
-Click on your name in the top-right, then click "Preferences" in the drop-down  
+
+***
+
+## Click on your name in the top-right, then click "Preferences" in the drop-down  
 ![5](https://s3.amazonaws.com/wiki_getting_started/devcenter_prefs.png)  
 
 ***
 
-Go to the bottom of the page, click "API"  
+## Go to the bottom of the page, click "API"  
 ![6](https://s3.amazonaws.com/wiki_getting_started/devcenter_api.png)  
 
 ***
 
-Click "Request Key" to get an Integrator's Key  
+## Click "Request Key" to get an Integrator's Key  
 ![7](https://s3.amazonaws.com/wiki_getting_started/devcenter_requestkey.png)  
 
 ***
 
-Copy down your Active Integrator Key, you will use this in a moment.   
-    You now are registered with DocuSign as a Dev Account and are ready to build the SDK sample. If you want to test your credentials before building the sample, you can visit http://aws2.docusign.com/DocuSignSample and input your username/password/key.   
+Copy down your Active Integrator Key   
+    You now are registered with DocuSign as a Dev Account and are ready to build the SDK sample. 
+    If you want to test your credentials before building the sample, you can visit http://aws2.docusign.com/DocuSignSample and input your username/password/key.   
