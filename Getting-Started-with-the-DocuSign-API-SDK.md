@@ -7,6 +7,7 @@ This page is designed to get you up and running with the DocuSign API SDK. In 5 
 
 
 Click "Get a FREE Dev Account"  
+
 Fill out the form that pops up  
 You will receive an email in a few minutes, open the email and click the "Setup" link.   
 Go through the Setup process (choose a password and security question)  
