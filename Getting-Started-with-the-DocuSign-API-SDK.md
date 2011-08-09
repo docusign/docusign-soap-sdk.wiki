@@ -11,9 +11,9 @@ Click "Get a FREE Dev Account"
 Fill out the form that pops up  
 ![2](https://s3.amazonaws.com/wiki_getting_started/devcenter_signupform.png)  
 You will receive an email in a few minutes, open the email and click the "Setup" link.  
-![3](https://s3.amazonaws.com/wiki_getting_started/devcenter_setup.png)  
+![3](https://s3.amazonaws.com/wiki_getting_started/devcenter_email.png)  
 Go through the Setup process (choose a password and security question)  
-![4](https://s3.amazonaws.com/wiki_getting_started/devcenter_setup.png)  
+![4](https://s3.amazonaws.com/wiki_getting_started/devcenter_form.png)  
 (You are now logged into the Demo Console)  
      When logging into your demo account, make sure you visit https://DEMO.docusign.net and not https://WWW.docusign.net  
 Click on your name in the top-right, then click "Preferences" in the drop-down  
