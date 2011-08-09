@@ -25,8 +25,8 @@ This page is designed to get you up and running with the DocuSign API SDK. In 5 
 
 ***
 
-(You are now logged into the Demo Console)  
-     When logging into your demo account, make sure you visit https://DEMO.docusign.net and not https://WWW.docusign.net  
+## You are now logged into the Demo Console  
+When logging into your demo account, make sure you visit https://DEMO.docusign.net and not https://WWW.docusign.net  
 
 
 ## Click on your name in the top-right, then click "Preferences" in the drop-down  
