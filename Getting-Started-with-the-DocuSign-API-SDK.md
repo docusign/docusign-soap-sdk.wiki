@@ -7,16 +7,20 @@ This page is designed to get you up and running with the DocuSign API SDK. In 5 
 
 
 Click "Get a FREE Dev Account"  
-![1](https://s3.amazonaws.com/wiki_getting_started/devcenter.png)
+![1](https://s3.amazonaws.com/wiki_getting_started/devcenter.png)  
 Fill out the form that pops up  
-
-You will receive an email in a few minutes, open the email and click the "Setup" link.   
+![2](https://s3.amazonaws.com/wiki_getting_started/devcenter_signupform.png)  
+You will receive an email in a few minutes, open the email and click the "Setup" link.  
+![3](https://s3.amazonaws.com/wiki_getting_started/devcenter_setup.png)  
 Go through the Setup process (choose a password and security question)  
+![4](https://s3.amazonaws.com/wiki_getting_started/devcenter_setup.png)  
 (You are now logged into the Demo Console)  
      When logging into your demo account, make sure you visit https://DEMO.docusign.net and not https://WWW.docusign.net  
 Click on your name in the top-right, then click "Preferences" in the drop-down  
+![5](https://s3.amazonaws.com/wiki_getting_started/devcenter_prefs.png)  
 Go to the bottom of the page, click "API"  
+![6](https://s3.amazonaws.com/wiki_getting_started/devcenter_api.png)  
 Click "Request Key" to get an Integrator's Key  
+![7](https://s3.amazonaws.com/wiki_getting_started/devcenter_requestkey.png)  
 Copy down your Active Integrator Key, you will use this in a moment.   
      You now are registered with DocuSign as a Dev Account and are ready to build the SDK sample. If you want to test your credentials before building the sample, you can visit http://aws2.docusign.com/DocuSignSample and input your username/password/key.   
-     To send a sample document  
