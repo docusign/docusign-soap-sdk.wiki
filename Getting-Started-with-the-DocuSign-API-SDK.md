@@ -45,4 +45,4 @@ When logging into your Demo account, make sure you visit https://DEMO.docusign.n
 ***
 
 You now are registered with DocuSign as a Dev Account and are ready to build the SDK sample!  
-If you want to test your credentials before building the sample, you can visit http://aws2.docusign.com/DocuSignSample and input your username/password/key.   
+If you want to test your credentials before building the sample, you can visit http://aws2.docusign.com/DocuSignSample and input your username/password/key combination.   
