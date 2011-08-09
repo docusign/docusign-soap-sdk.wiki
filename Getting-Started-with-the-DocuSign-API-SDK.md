@@ -42,5 +42,6 @@ When logging into your demo account, make sure you visit https://DEMO.docusign.n
 
 
 ## Copy down your Active Integrator Key   
-You now are registered with DocuSign as a Dev Account and are ready to build the SDK sample. 
+![8](https://s3.amazonaws.com/wiki_getting_started/devcenter_intkey.png)  
+You now are registered with DocuSign as a Dev Account and are ready to build the SDK sample!  
 If you want to test your credentials before building the sample, you can visit http://aws2.docusign.com/DocuSignSample and input your username/password/key.   
