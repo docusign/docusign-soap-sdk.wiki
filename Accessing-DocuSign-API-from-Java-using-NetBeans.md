@@ -46,7 +46,7 @@ Now create a simple test.  You will need to plug in your account id here to make
 
 `        EnvelopeStatusChangeFilter filter = new EnvelopeStatusChangeFilter();`
 
-`        GregorianCalendar cal = new GregorianCalendar(2011, 04, 01);`
+`        GregorianCalendar cal = new GregorianCalendar(2011, Calendar.APRIL, 1);`
 
 `        filter.setStatusChangedSince(DatatypeFactory.newInstance().newXMLGregorianCalendar(cal));`
 
