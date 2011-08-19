@@ -3,7 +3,6 @@ This page is designed to get you up and running with the DocuSign API SDK. In 5 
 - Log into the Demo Console  
 - Get your Integrator Key  
 - Test your settings  
-- Send a sample document  
 
 
 ## 0) Visit the following URL  
