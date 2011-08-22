@@ -2,7 +2,7 @@ Welcome to the DocuSign-eSignature-SDK wiki!
 
 This is intended to be a supplement to the documentation you can get from <a href="http://www.docusign.com/devcenter">DocuSign eSignature Developer Center</a>
 
-First, you will want to create a DocuSign Developer Account (free) by following this tutorial: [[Getting Started with the DocuSign API SDK]]
+First, you will want to create a DocuSign Developer Account (free) by following this tutorial: [[0. Getting Started with the DocuSign API SDK]]
 
 We have put together some walkthroughs that will get you going with eSignature development.  You probably want to start with the basics like sending your first electronic signature envelope:
 [[Code Walkthrough _ Create And Send Envelope|Code Walkthrough-_-Create And Send Envelope]]
