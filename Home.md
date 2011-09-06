@@ -13,11 +13,11 @@ Code Walkthroughs:
 [[Code Walkthrough _ Signer Attachments|Code Walkthrough-_-Signer Attachments]]  
 [[Code Walkthrough _ Embedded Signing|Code Walkthrough-_-Embedded Signing]]  
 
-DocuSign Concepts:  
+**DocuSign Concepts**  
 Tabs: [[Concepts _ Tabs|Concepts-_-Tabs]]  
 *  [[Code Walkthrough _ Anchor Tabs|Code Walkthrough-_-Anchor Tabs]].
 
-Terms to Know:  
+**Terms to Know**  
 `Integrator Key` - Identifies a single integration. Every API request includes the Integrator Key and a Username(Email)/Password combination.  
 `Envelope` - Just like a normal Postal Envelope. It contains components like Documents, Recipients, and Tabs.  
 `Document` - The PDF, Doc, Image, or other item you want signed. If it is not a PDF you must include the File Extension in the API call.  
