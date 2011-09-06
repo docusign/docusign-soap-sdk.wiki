@@ -7,20 +7,38 @@ First Step:
 [[Getting Started with the DocuSign API SDK]]
 
 Code Walkthroughs:  
-[[Code Walkthrough _ Create And Send Envelope|Code Walkthrough-_-Create And Send Envelope]]
-[[Code Walkthrough _ The RequestStatus methods|Code Walkthrough-_-The RequestStatus methods]]
-[[Code Walkthrough _ Retrieving Documents from DocuSign|Code Walkthrough-_-Retrieving Documents from DocuSign]]
-[[Code Walkthrough _ Signer Attachments|Code Walkthrough-_-Signer Attachments]] 
-[[Code Walkthrough _ Embedded Signing|Code Walkthrough-_-Embedded Signing]] 
+[[Code Walkthrough _ Create And Send Envelope|Code Walkthrough-_-Create And Send Envelope]]  
+[[Code Walkthrough _ The RequestStatus methods|Code Walkthrough-_-The RequestStatus methods]]  
+[[Code Walkthrough _ Retrieving Documents from DocuSign|Code Walkthrough-_-Retrieving Documents from DocuSign]]  
+[[Code Walkthrough _ Signer Attachments|Code Walkthrough-_-Signer Attachments]]  
+[[Code Walkthrough _ Embedded Signing|Code Walkthrough-_-Embedded Signing]]  
 
-DocuSign Concepts: 
-Tabs: [[Concepts _ Tabs|Concepts-_-Tabs]]
+DocuSign Concepts:  
+Tabs: [[Concepts _ Tabs|Concepts-_-Tabs]]  
 *  [[Code Walkthrough _ Anchor Tabs|Code Walkthrough-_-Anchor Tabs]].
 
-A common requirement for debugging is to look at SOAP traces. 
-* .NET directions: [[How to acquire a SOAP trace for debugging (Windows)]]
-* Ruby directions: [[How to acquire a SOAP trace for debugging Ruby]]
+Terms to Know:  
+Integrator Key - Identifies a single integration. Every API request includes the Integrator Key and a Username(Email)/Password combination.  
+Envelope - Just like a normal Postal Envelope. It contains components like Documents, Recipients, and Tabs.  
+Document - The PDF, Doc, Image, or other item you want signed. If it is not a PDF you must include the File Extension in the API call.  
+Tab - Tied to a position of a Document and defines what happens there. For example, you have a SignHere Tab wherever you want a Recipient to sign.  
+Recipient - The person (people) you want to send the Envelope to. Requires a UserName and Email.  
+Captive Recipient - Recipient signs in an iFrame on your website instead of receiving an email.  
+PowerForm - A pre-created Envelope that you can launch instead of writing server-side code.  
 
-NetBeans and DocuSign API: [[Accessing DocuSign API from Java using NetBeans]]
+Popular API Methods:  
+CreateAndSendEnvelope - Create Envelope, specify Recipients, Documents, and Tabs on the Documents within that Envelope. Recipient(s) receive an email with a link back to DocuSign to Sign the Envelope.  
+CreateAndSendEnvelopeFromTemplates - Create an Envelope from a Template on your account.  
+RequestSenderToken - Edit the Envelope in the DocuSign Tagger before sending.  
+RequestRecipientToken - Used for Embedded Signing where you don't want the (Captive) Recipient to leave your website.  
+RequestStatus - Detailed information about an existing Envelope.  
+RequestPDF - Get a copy of the Envelope PDF  
+
+Debugging SOAP traces:  
+* .NET directions: [[How to acquire a SOAP trace for debugging (Windows)]]  
+* Ruby directions: [[How to acquire a SOAP trace for debugging Ruby]]  
+
+NetBeans and DocuSign API:  
+[[Accessing DocuSign API from Java using NetBeans]]  
 
 Want to see more walkthroughs or best practices? Let us know! If you have any contributions you can also edit this Wiki to help other DocuSign API developers. 
