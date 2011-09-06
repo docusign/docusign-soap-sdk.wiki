@@ -1,4 +1,3 @@
-
 **DocuSign Developer Center**  
 <a href="http://www.docusign.com/devcenter">DocuSign eSignature Developer Center</a>
 
@@ -13,7 +12,8 @@
 [[Code Walkthrough _ Embedded Signing|Code Walkthrough-_-Embedded Signing]]  
 
 **DocuSign Concepts**  
-Tabs: [[Concepts _ Tabs|Concepts-_-Tabs]]  
+Tabs:  
+[[Concepts _ Tabs|Concepts-_-Tabs]]  
 *  [[Code Walkthrough _ Anchor Tabs|Code Walkthrough-_-Anchor Tabs]].
 
 **Terms to Know**  
