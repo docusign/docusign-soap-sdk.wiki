@@ -1,5 +1,5 @@
-**DocuSign Developer Center**  
-<a href="http://www.docusign.com/devcenter">DocuSign eSignature Developer Center</a>
+
+**<a href="http://www.docusign.com/devcenter">DocuSign eSignature Developer Center</a>**
 
 **First Step**  
 [[Getting Started with the DocuSign API SDK]]
