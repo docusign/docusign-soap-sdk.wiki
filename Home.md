@@ -1,12 +1,11 @@
-Welcome to the DocuSign-eSignature-SDK Wiki!
 
-DocuSign Developer Center
+**DocuSign Developer Center**  
 <a href="http://www.docusign.com/devcenter">DocuSign eSignature Developer Center</a>
 
-First Step:  
+**First Step**  
 [[Getting Started with the DocuSign API SDK]]
 
-Code Walkthroughs:  
+**Code Walkthroughs**  
 [[Code Walkthrough _ Create And Send Envelope|Code Walkthrough-_-Create And Send Envelope]]  
 [[Code Walkthrough _ The RequestStatus methods|Code Walkthrough-_-The RequestStatus methods]]  
 [[Code Walkthrough _ Retrieving Documents from DocuSign|Code Walkthrough-_-Retrieving Documents from DocuSign]]  
@@ -26,7 +25,7 @@ Tabs: [[Concepts _ Tabs|Concepts-_-Tabs]]
 `Captive Recipient` - Recipient signs in an iFrame on your website instead of receiving an email.  
 `PowerForm` - A pre-created Envelope that you can launch instead of writing server-side code.  
 
-Popular API Methods:  
+**Popular API Methods**  
 `CreateAndSendEnvelope` - Create Envelope, specify Recipients, Documents, and Tabs on the Documents within that Envelope. Recipient(s) receive an email with a link back to DocuSign to Sign the Envelope.  
 `CreateAndSendEnvelopeFromTemplates` - Create an Envelope from a Template on your account.  
 `RequestSenderToken` - Edit the Envelope in the DocuSign Tagger before sending.  
@@ -34,11 +33,12 @@ Popular API Methods:
 `RequestStatus` - Detailed information about an existing Envelope.  
 `RequestPDF` - Get a copy of the Envelope PDF  
 
-Debugging SOAP traces:  
+**Debugging SOAP traces**    
 * .NET directions: [[How to acquire a SOAP trace for debugging (Windows)]]  
 * Ruby directions: [[How to acquire a SOAP trace for debugging Ruby]]  
 
-NetBeans and DocuSign API:  
+**NetBeans and DocuSign API**  
 [[Accessing DocuSign API from Java using NetBeans]]  
+
 
 Want to see more walkthroughs or best practices? Let us know! If you have any contributions you can also edit this Wiki to help other DocuSign API developers. 
