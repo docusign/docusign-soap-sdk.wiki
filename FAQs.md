@@ -1,10 +1,9 @@
-
 **Question**  
 I haven't been able to find any error handling guidelines within the developer documentation. The examples in the SDK all show the api calls being wrapped in a handler that catches exceptions of System.Exception.  This is bad practice as the most specific exception types should be handled in a way that is consistant with the kind of recourse that can be accomplished given the exception encountered.  That is to say, if it's a timeout, we might want to try again a few times.  If input is invalid, we should report back to the user and possibly log, if the server is unreachable, we might need to fail out and notify support that the document was not sent correctly and have support manually send out the forms from within docusign.  
 **Answer**  
 The published method for capturing SOAP traces does not work when using the dsapi.asmx endpoint.  This is because it is a Web Service Reference whereas the api.asmx endpoint is a WCF Service Reference.  I just switched to using the api.asmx endpoint as it looks like it would be a lot of work to capture the trace for the other endpoint.  
 Also, something else of note is that the exceptions thrown that I had mentioned earlier as specific to using a Web Service.  If you're using the api.asmx endpoint you will get exceptions of type System.ServiceModel.FaultException when something goes wrong (the only exception type that WCF can send over the wire) and System.ServiceModel.EndpointNotFoundException if the service is unavailable.  
-Language: .NET  
-Forum Link(s):  
+**Language:** .NET  
+**Forum Link(s):  **
 http://community.docusign.com/t5/DocuSign-API-Integration-NET/Preparing-for-API-Cert-Error-Handling-and-Call-Trace-Files/td-p/5617  
 http://community.docusign.com/t5/DocuSign-API-Integration-NET/Preparing-for-API-Cert-Error-Handling-and-Call-Trace-Files/td-p/5617/page/2  
