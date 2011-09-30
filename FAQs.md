@@ -4,6 +4,6 @@ I haven't been able to find any error handling guidelines within the developer d
 The published method for capturing SOAP traces does not work when using the dsapi.asmx endpoint.  This is because it is a Web Service Reference whereas the api.asmx endpoint is a WCF Service Reference.  I just switched to using the api.asmx endpoint as it looks like it would be a lot of work to capture the trace for the other endpoint.  
 Also, something else of note is that the exceptions thrown that I had mentioned earlier as specific to using a Web Service.  If you're using the api.asmx endpoint you will get exceptions of type System.ServiceModel.FaultException when something goes wrong (the only exception type that WCF can send over the wire) and System.ServiceModel.EndpointNotFoundException if the service is unavailable.  
 **Language:** .NET  
-**Forum Link(s):  **
+**Forum Link(s):**  
 http://community.docusign.com/t5/DocuSign-API-Integration-NET/Preparing-for-API-Cert-Error-Handling-and-Call-Trace-Files/td-p/5617  
 http://community.docusign.com/t5/DocuSign-API-Integration-NET/Preparing-for-API-Cert-Error-Handling-and-Call-Trace-Files/td-p/5617/page/2  
