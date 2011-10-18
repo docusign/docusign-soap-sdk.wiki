@@ -1,4 +1,3 @@
-
 **<a href="http://www.docusign.com/devcenter">DocuSign eSignature Developer Center</a>**
 
 **First Step**  
@@ -10,11 +9,11 @@
 [[Code Walkthrough _ Retrieving Documents from DocuSign|Code Walkthrough-_-Retrieving Documents from DocuSign]]  
 [[Code Walkthrough _ Signer Attachments|Code Walkthrough-_-Signer Attachments]]  
 [[Code Walkthrough _ Embedded Signing|Code Walkthrough-_-Embedded Signing]]  
+[[Code Walkthrough _ Anchor Tabs|Code Walkthrough-_-Anchor Tabs]]  
 
 **DocuSign Concepts**  
 Tabs:  
 [[Concepts _ Tabs|Concepts-_-Tabs]]  
-*  [[Code Walkthrough _ Anchor Tabs|Code Walkthrough-_-Anchor Tabs]].
 
 **Terms to Know**  
 `Integrator Key` - Identifies a single integration. Every API request includes the Integrator Key and a Username(Email)/Password combination.  
