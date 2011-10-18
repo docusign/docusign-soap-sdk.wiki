@@ -39,5 +39,12 @@ Tabs:
 **NetBeans and DocuSign API**  
 [[Accessing DocuSign API from Java using NetBeans]]  
 
+**Blog Posts**  
+<a href="http://www.docusign.com/node/2406">Create DocuSign HTTP Header Authentication in .NET</a>  
+<a href="http://www.docusign.com/node/2388">API Typography</a>  
+<a href="http://www.docusign.com/node/2380">Populate Dynamic Tabs in a Template</a>  
+<a href="http://www.docusign.com/node/2379">DocuSign and Twilio - Void Envelopes by Phone</a>  
+
+
 
 Want to see more walkthroughs or best practices? Let us know! If you have any contributions you can also edit this Wiki to help other DocuSign API developers. 
