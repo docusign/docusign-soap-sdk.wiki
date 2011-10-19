@@ -12,8 +12,8 @@
 [[Code Walkthrough _ Anchor Tabs|Code Walkthrough-_-Anchor Tabs]]  
 
 **DocuSign Concepts**  
-Tabs:  
 [[Concepts _ Tabs|Concepts-_-Tabs]]  
+[[Concepts _ Recipients|Concepts-_-Recipients]]  
 
 **Terms to Know**  
 `Integrator Key` - Identifies a single integration. Every API request includes the Integrator Key and a Username(Email)/Password combination.  
