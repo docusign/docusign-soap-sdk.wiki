@@ -13,7 +13,7 @@
 
 **DocuSign Concepts**  
 [[Concepts _ Tabs|Concepts-_-Tabs]]  
-[Concepts_Recipients](https://github.com/docusign/DocuSign-eSignature-SDK/wiki/Concepts_Recipients)
+[Concepts _ Recipients](https://github.com/docusign/DocuSign-eSignature-SDK/wiki/Concepts_Recipients)
 
 **Terms to Know**  
 `Integrator Key` - Identifies a single integration. Every API request includes the Integrator Key and a Username(Email)/Password combination.  
