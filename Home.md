@@ -3,6 +3,10 @@
 **First Step**  
 [[Getting Started with the DocuSign API SDK]]
 
+** Important Links**  
+[Developer Center Homepage](http://docusign.com/devcenter)
+[Community Forums](http://community.docusign.com)
+
 **Code Walkthroughs**  
 [[Code Walkthrough _ Create And Send Envelope|Code Walkthrough-_-Create And Send Envelope]]  
 [[Code Walkthrough _ The RequestStatus methods|Code Walkthrough-_-The RequestStatus methods]]  
@@ -11,7 +15,7 @@
 [[Code Walkthrough _ Embedded Signing|Code Walkthrough-_-Embedded Signing]]  
 [[Code Walkthrough _ Anchor Tabs|Code Walkthrough-_-Anchor Tabs]]  
 
-**DocuSign Concepts**  
+**Concepts**  
 [[Concepts _ Tabs|Concepts-_-Tabs]]  
 [Concepts _ Recipients](https://github.com/docusign/DocuSign-eSignature-SDK/wiki/Concepts_Recipients)
 
@@ -45,6 +49,9 @@
 <a href="http://www.docusign.com/node/2380">Populate Dynamic Tabs in a Template</a> - Oct. 3, 2011  
 <a href="http://www.docusign.com/node/2379">DocuSign and Twilio - Void Envelopes by Phone</a> - Sept. 30, 2011  
 
+**Knowledge Base**  
+[How to Get and Set Up Your Integrator Key](http://community.docusign.com/t5/Announcements-Knowledge-Base/How-to-Get-and-Setup-Your-Integrator-Key/ta-p/4587)  
+[DocuSign Certification Steps](http://community.docusign.com/t5/Announcements-Knowledge-Base/DocuSign-Certification-Steps/ta-p/3417)  
 
 
 Want to see more walkthroughs or best practices? Let us know! If you have any contributions you can also edit this Wiki to help other DocuSign API developers. 
