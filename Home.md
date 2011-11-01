@@ -4,7 +4,7 @@
 [[Getting Started with the DocuSign API SDK]]
 
 **Important Links**  
-[Developer Center Homepage](http://docusign.com/devcenter)
+[Developer Center Homepage](http://docusign.com/devcenter)  
 [Community Forums](http://community.docusign.com)
 
 **Code Walkthroughs**  
