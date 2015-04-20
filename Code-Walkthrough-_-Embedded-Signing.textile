@@ -15,7 +15,7 @@ h3. How it works
 Embedded Signing works by running a streamlined version of the DocuSign service inside of an iframe in your web application. Your application will make a request to DocuSign to start an Embedded Signing session for a particular Recipient, and DocuSign will provide you with a single use url (known as a RecipientToken) that can be used to start the session.
 
 Your application will then set the iframe's src attribute to this url, and the Embedded Signing session will start. 
-While the session is running, DocuSign will conduct the signing ceremony in the iframe. When the Recipient concludes the signing ceremony by signing the documents (or indicating that they do not wish to sign), DocuSign will redirect the iframe to an url, known as a ClientURL, designated by you. When your application detects that the ClientURL is requested, you can then continue with your application workflow.
+While the session is running, DocuSign will conduct the signing ceremony in the iframe. When the Recipient concludes the signing ceremony by signing the documents (or indicating that they do not wish to sign), DocuSign will redirect the iframe to a url, known as a ClientURL, designated by you. When your application detects that the ClientURL is requested, you can then continue with your application workflow.
 
 
 h4. The RecipientToken
